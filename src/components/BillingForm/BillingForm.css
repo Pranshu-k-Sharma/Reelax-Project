@@ -1,0 +1,81 @@
+.billing-card {
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+}
+
+.billing-form {
+  padding: clamp(var(--space-5), 2.5vw, var(--space-9));
+}
+
+.billing-form__header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-bottom: var(--space-7);
+}
+
+.billing-form__eyebrow {
+  font-size: var(--font-size-12);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+}
+
+.billing-form__title {
+  margin: 0;
+  font-size: clamp(var(--font-size-22), 1.6rem + 0.8vw, 2rem);
+  font-weight: 700;
+  line-height: var(--line-height-tight);
+}
+
+.billing-form__section-title {
+  margin: 0;
+  font-size: var(--font-size-18);
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.billing-form__subtitle {
+  margin: var(--space-1) 0 0;
+  max-width: 34rem;
+  font-size: var(--font-size-14);
+  color: var(--color-text-secondary);
+}
+
+.billing-form__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(var(--space-3), 1.2vw, var(--space-4)) clamp(var(--space-4), 1.5vw, var(--space-5));
+}
+
+.billing-form__footer-divider {
+  height: 1px;
+  margin: var(--space-7) 0 var(--space-5);
+  background: var(--color-border);
+}
+
+.billing-form__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-3);
+}
+
+@media (max-width: 767px) {
+  .billing-form {
+    padding: var(--space-5);
+  }
+
+  .billing-form__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .billing-form__title {
+    font-size: var(--font-size-22);
+  }
+
+  .billing-form__subtitle {
+    max-width: none;
+  }
+}
